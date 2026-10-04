@@ -66,7 +66,7 @@ pipeline {
         stage ('shellcheck') {
           agent {
             docker {
-              image 'ysebastia/shellcheck:0.9.0-r2'
+              image 'ysebastia/shellcheck:0.11.0'
             }
           }
           steps {
